@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.bak
+.venv/
+build/
+dist/
+demos/
+fonts/
+*.mp4
+*.mkv
+*.wav
+calibration.json
+gui_settings.json
